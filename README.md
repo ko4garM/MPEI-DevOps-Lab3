@@ -41,7 +41,7 @@
 
 # Выполнить клонирования репозитория
 ```bash
-git clone -b lab3-variant21 https://github.com/ko4garM/MPEI-DevOps-Lab3.git
+git clone https://github.com/ko4garM/MPEI-DevOps-Lab3.git
 ```
 # Перейти в папку проекта
 ```bash
